@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Hriday Pratim Barman 👋
 
-<!--
-**Hriday23-pro/Hriday23-pro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MBA graduate interested in business analytics, operations and marketing.
 
-Here are some ideas to get you started:
+## Academic Publications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Artificial Intelligence Meets Entrepreneurship: Navigating Marketing Personalization
+
+- **Role:** Book chapter co-author
+- **Book:** Artificial Intelligence for Marketing Strategies: Real-Life Applications and Case Studies
+- **Chapter:** 8
+- **Co-authors:** Apoorba Mukherjee, Hriday Pratim Barman, Renu Girotra
+- **Publisher:** Chapman and Hall/CRC (Taylor & Francis)
+- **First published:** 2026
+
+[View chapter on Taylor & Francis](https://doi.org/10.1201/9781003623915-8) · [View book on Routledge](https://www.routledge.com/Artificial-Intelligence-for-Marketing-Strategies-Real-Life-Application/Alagarsamy-Choudhary-Dhaou-Kannan-Musiolik/p/book/9781003623915)
