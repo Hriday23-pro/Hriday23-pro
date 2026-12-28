@@ -2,6 +2,11 @@
 
 MBA graduate interested in business analytics, operations and marketing.
 
+## Tableau Projects
+
+- [Blinkit Delivery Performance](https://public.tableau.com/app/profile/hriday.pratim.barman/viz/BlinkitDeliveryPerformance_17984764930600/BlinkitDeliveryPerformance): late deliveries by store and time of day, across 1,500 orders in a case dataset
+- [LogiTech Sales Performance and Pipeline Review](https://public.tableau.com/app/profile/hriday.pratim.barman/viz/Hriday_P_Barman_NextLeap_LogiTech_Sales_Workbook/CompanyOverview): win rate, revenue and open pipeline, across 8,800 deals in a case dataset
+
 ## Academic Publications
 
 ### Artificial Intelligence Meets Entrepreneurship: Navigating Marketing Personalization
